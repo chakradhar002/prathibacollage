@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Calculator</h2>
+
+<button onclick="addNumbers()">Add Numbers</button>
+
+<p id="result"></p>
+
+<script>
+    function addNumbers() {
+        let a = 10;
+        let b = 20;
+
+        let sum = a + b;
+
+        document.getElementById("result").innerHTML =
+            "Total = " + sum;
+			
+			console.log("sum of two number"+sum);
+    }
+</script>
+
+</body>
+</html>
