@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Callback Calculator</h2>
+
+<button onclick="calculate()">Calculate Sum</button>
+
+<h3 id="result"></h3>
+
+<script>
+
+function calculateNumbers(a, b, callback) {
+
+    let sum = a + b;
+
+    callback(sum);
+
+}
+
+function displayResult(value) {
+
+    document.getElementById("result").innerHTML =
+        "Total = " + value;
+
+}
+
+function calculate() {
+
+    calculateNumbers(100, 200, displayResult);
+
+}
+
+</script>
+
+</body>
+</html>

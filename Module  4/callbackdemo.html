@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Promise Demo</title>
+</head>
+<body>
+
+    <h2>Promise Example</h2>
+
+    <button id="btn">Execute Promise</button>
+
+    <h3 id="result">Result will appear here</h3>
+
+    <script>
+
+        // Create Promise
+        let promise = new Promise(function(resolve, reject) {
+
+            let success = true;
+
+            if(success) {
+                resolve("Operation Successful");
+            } else {
+                reject("Operation Failed");
+            }
+
+        });
+
+        // Call Promise when button is clicked
+        document.getElementById("btn")
+		
+        .addEventListener("click", function() {
+
+            promise.then(function(result) {
+
+                document.getElementById("result").innerHTML = result;
+
+            }).catch(function(error) {
+
+                document.getElementById("result").innerHTML = error;
+
+            });
+
+        });
+
+    </script>
+
+</body>
+</html>

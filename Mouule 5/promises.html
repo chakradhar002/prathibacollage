@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Promise Demo</h2>
+
+<button onclick="executePromise(true)">Success</button>
+
+<button onclick="executePromise(false)">Failure</button>
+
+<h3 id="result"></h3>
+
+<script>
+
+function executePromise(success) {
+
+    let promise = new Promise(function(resolve, reject) {
+
+        if(success) {
+
+            resolve("Operation Successful!");
+
+        } else {
+
+            reject("Operation Failed!");
+
+        }
+
+    });
+
+    promise.then(function(result) {
+
+        document.getElementById("result").innerHTML = result;
+
+    }).catch(function(error) {
+
+        document.getElementById("result").innerHTML = error;
+
+    });
+
+}
+
+</script>
+
+</body>
+</html>
