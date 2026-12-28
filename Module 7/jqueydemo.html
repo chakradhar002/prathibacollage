@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First jQuery Program</title>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+
+    <h1 id="heading">Welcome to jQuery</h1>
+
+    <button id="change">Change Text</button>
+    <button id="hide">Hide Heading</button>
+    <button id="show">Show Heading</button>
+
+    <script>
+
+        $(document).ready(function() {
+
+            $("#change").click(function() {
+                $("#heading").text("Hello Students!");
+            });
+
+            $("#hide").click(function() {
+                $("#heading").hide();
+            });
+
+            $("#show").click(function() {
+                $("#heading").show();
+            });
+
+        });
+
+    </script>
+
+</body>
+</html>
