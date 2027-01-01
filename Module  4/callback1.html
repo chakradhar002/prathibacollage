@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Callback Demo 1</h2>
+
+<button onclick="startProcess()">Start Process</button>
+
+<p id="result"></p>
+
+<script>
+
+function displayMessage() {
+    document.getElementById("result").innerHTML =
+        "Welcome to JavaScript!";
+}
+
+function startProcess(callback) {
+
+    callback();
+
+}
+
+</script>
+
+</body>
+</html>

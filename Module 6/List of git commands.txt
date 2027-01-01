@@ -1,0 +1,157 @@
+GIT COMMANDS CHEAT SHEET
+========================
+
+1. INSTALLATION AND CONFIGURATION
+---------------------------------
+git --version
+git config --global user.name "Your Name"
+git config --global user.email "your@email.com"
+git config --list
+
+2. INITIALIZE REPOSITORY
+------------------------
+mkdir EmployeeManagement
+cd EmployeeManagement
+git init
+git status
+
+3. ADD AND COMMIT
+-----------------
+git add filename
+git add .
+git commit -m "Initial commit"
+git status
+git log
+git log --oneline
+git diff
+git diff --staged
+
+4. REMOTE REPOSITORY
+--------------------
+git remote add origin repository-url
+git remote -v
+git branch -M main
+git push -u origin main
+
+5. CLONE, PUSH, PULL AND FETCH
+------------------------------
+git clone repository-url
+git push
+git push origin main
+git pull
+git pull origin main
+git fetch
+git fetch origin
+
+6. BRANCHING
+------------
+git branch
+git branch feature-login
+git switch feature-login
+git switch -c feature-registration
+git checkout main
+git branch -d feature-login
+git branch -D feature-login
+git push -u origin feature-login
+
+7. MERGING
+----------
+git switch main
+git pull origin main
+git merge feature-login
+git push origin main
+git merge --abort
+
+8. REBASE
+---------
+git fetch origin
+git rebase origin/main
+git rebase --continue
+git rebase --abort
+
+9. STASH
+--------
+git stash
+git stash list
+git stash pop
+git stash apply
+git stash drop
+
+10. UNDO CHANGES
+---------------
+git restore filename
+git restore .
+git restore --staged filename
+git revert commit-id
+git reset --soft HEAD~1
+git reset --mixed HEAD~1
+git reset --hard HEAD~1
+
+WARNING: git reset --hard permanently discards
+uncommitted changes. Use carefully.
+
+11. TAGS
+--------
+git tag
+git tag v1.0
+git push origin v1.0
+git push origin --tags
+git tag -d v1.0
+
+12. .GITIGNORE
+--------------
+Create a file named .gitignore.
+
+Example:
+node_modules/
+target/
+.env
+*.log
+.class
+
+13. INSPECTION COMMANDS
+----------------------
+git status
+git show
+git log --oneline --graph --all
+git branch -a
+git remote -v
+git ls-files
+
+14. COMMON TEAM WORKFLOW
+------------------------
+git clone repository-url
+git switch -c feature/my-feature
+
+# Make code changes
+
+git status
+git add .
+git commit -m "Add new feature"
+git push -u origin feature/my-feature
+
+# Create a Pull Request on GitHub/GitLab.
+
+git switch main
+git pull origin main
+
+15. IMPORTANT COMMAND MEANINGS
+------------------------------
+init       - Initialize repository
+status     - Check repository status
+add        - Stage changes
+commit     - Save changes
+log        - View commit history
+diff       - Compare changes
+clone      - Download repository
+push       - Upload commits
+pull       - Download and integrate changes
+fetch      - Download remote updates
+branch     - Manage branches
+switch     - Switch branches
+merge      - Combine branches
+rebase     - Replay commits on another base
+stash      - Temporarily save changes
+restore    - Restore files
+revert     - Reverse a commit
+reset      - Move branch pointer

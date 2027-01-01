@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Multiple Callback Functions</h2>
+
+<button onclick="performAddition()">Addition</button>
+
+<button onclick="performSubtraction()">Subtraction</button>
+
+<button onclick="performMultiplication()">Multiplication</button>
+
+<h3 id="result"></h3>
+
+<script>
+
+function calculator(a, b, callback) {
+
+    let result = callback(a, b);
+
+    document.getElementById("result").innerHTML =
+        "Result = " + result;
+
+}
+
+function add(a, b) {
+    return a + b;
+}
+
+function subtract(a, b) {
+    return a - b;
+}
+
+function multiply(a, b) {
+    return a * b;
+}
+
+function performAddition() {
+    calculator(20, 10, add);
+}
+
+function performSubtraction() {
+    calculator(20, 10, subtract);
+}
+
+function performMultiplication() {
+    calculator(20, 10, multiply);
+}
+
+</script>
+
+</body>
+</html>

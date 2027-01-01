@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Async Await Example</title>
+</head>
+
+<body>
+
+    <h2>Fetch User Details</h2>
+
+    <button onclick="loadUser()">
+        Load User
+    </button>
+
+    <h3>User Details:</h3>
+
+    <p id="result">Click the button to load user details</p>
+
+    <script>
+
+        async function loadUser() {
+
+            try {
+
+                let response = await fetch(
+                    "https://jsonplaceholder.typicode.com/users/1"
+                );
+
+                if(!response.ok) {
+                    throw new Error("HTTP error: " + response.status);
+                }
+
+                let user = await response.json();
+				console.log("name-->"+user.name);
+				console.log("name-->"+user.email);
+
+                document.getElementById("result").innerHTML =
+                    user.name + " - " + user.email;
+
+            } catch(error) {
+
+                document.getElementById("result").innerHTML =
+                    "Error: " + error.message;
+
+                console.log(error);
+
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>

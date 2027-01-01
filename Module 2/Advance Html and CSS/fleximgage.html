@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flexible Images Demo</title>
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <style>
+
+        body {
+            font-family: Arial;
+            margin: 20px;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+            background: lightyellow;
+            padding: 20px;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* Tablet */
+        @media(max-width: 768px) {
+            .container {
+                width: 95%;
+            }
+        }
+
+        /* Mobile */
+        @media(max-width: 480px) {
+            .container {
+                width: 100%;
+                padding: 10px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>Flexible Image Example</h2>
+
+        <img
+          src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200"
+          alt="Beautiful landscape">
+
+        <p>
+          This image automatically adjusts
+          according to the screen width.
+        </p>
+
+    </div>
+
+</body>
+</html>
